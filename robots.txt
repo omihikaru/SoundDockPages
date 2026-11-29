@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omihikaru.github.io/SoundDockPages/sitemap.xml

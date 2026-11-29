@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>声坞 SoundReceiver｜Windows 电脑变成 AirPlay/DLNA/蓝牙音频接收器</title>
+<meta name="description" content="声坞（SoundReceiver）是一款 Windows 无线音频接收器：iPhone / iPad 用隔空播放（AirPlay），安卓与鸿蒙用 Wi-Fi 投播（DLNA），或直接蓝牙配对，手机里的声音从电脑扬声器播放。局域网直连，无需账号，中英双语界面。">
+<meta name="keywords" content="声坞,SoundReceiver,AirPlay 接收器,Windows 音频接收器,DLNA 投播,隔空播放,蓝牙音频接收,电脑当音箱">
+<meta name="author" content="OMIHIKARU">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#101013">
+<link rel="canonical" href="https://omihikaru.github.io/SoundDockPages/">
+<link rel="alternate" hreflang="zh-CN" href="https://omihikaru.github.io/SoundDockPages/">
+<link rel="alternate" hreflang="en" href="https://omihikaru.github.io/SoundDockPages/en/">
+<link rel="alternate" hreflang="x-default" href="https://omihikaru.github.io/SoundDockPages/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="声坞 SoundReceiver">
+<meta property="og:url" content="https://omihikaru.github.io/SoundDockPages/">
+<meta property="og:title" content="声坞 SoundReceiver — 把 Windows 电脑变成无线音频接收器">
+<meta property="og:description" content="iPhone 用隔空播放、安卓与鸿蒙用 Wi-Fi 投播、或者直接蓝牙配对，手机里的声音从电脑扬声器播放。局域网直连，无需账号。">
+<meta property="og:image" content="https://omihikaru.github.io/SoundDockPages/assets/img/shot-main-zh.png">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="声坞主界面：隔空播放、Wi-Fi 投播与蓝牙三个开关">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="声坞 SoundReceiver — Windows 无线音频接收器">
+<meta name="twitter:description" content="把 Windows 电脑变成 AirPlay / DLNA / 蓝牙音频接收器，手机声音一键投到电脑播放。">
+<meta name="twitter:image" content="https://omihikaru.github.io/SoundDockPages/assets/img/shot-main-zh.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <img src="assets/img/icon-64.png" alt="声坞 SoundReceiver 应用图标" width="30" height="30">
+      <span><span class="brand-name">声坞</span><span class="brand-en">SoundReceiver</span></span>
+    </a>
+    <nav class="header-nav">
+      <span class="lang-switch"><a href="./" aria-current="true">中文</a> · <a href="en/" hreflang="en" lang="en">EN</a></span>
+      <a class="btn btn-primary header-cta" href="ms-windows-store://pdp/?productid=9P70SVL1MZCH">获取应用</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title" style="border-top:none">
+    <div class="wrap">
+      <h1 id="hero-title">把 Windows 电脑<br>变成一台<span class="accent">无线音箱</span></h1>
+      <p class="hero-lead">
+        声坞（SoundReceiver）是 Windows 上的无线音频接收器。iPhone 与 iPad 用隔空播放（AirPlay），
+        安卓与鸿蒙手机用 Wi-Fi 投播（DLNA），或者直接蓝牙配对 —— 手机里的声音立刻从电脑接的扬声器放出来。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="ms-windows-store://pdp/?productid=9P70SVL1MZCH">从 Microsoft Store 获取</a>
+        <a class="btn btn-ghost" href="#how">看看怎么用</a>
+      </div>
+      <p class="hero-note">按钮会用微软商店打开应用页；若没有反应，请改用浏览器访问
+        <a href="https://apps.microsoft.com/detail/9P70SVL1MZCH" rel="noopener">apps.microsoft.com</a> 搜索「声坞」。
+      </p>
+      <ul class="badges">
+        <li>Windows 10 2004 及以上 / Windows 11</li>
+        <li>x64</li>
+        <li>中英双语界面</li>
+        <li>托盘常驻</li>
+        <li>无需账号</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="channels-title">
+    <div class="wrap">
+      <h2 id="channels-title">三种投播方式，手机不用装 App</h2>
+      <p class="section-lead">打开对应开关即可被发现，手机端用系统自带功能就能找到「声坞」。三条通道可以按需同时开启。</p>
+      <div class="channels">
+        <article class="card">
+          <h3>隔空播放 <span class="tag">AirPlay</span></h3>
+          <p>为 iPhone 与 iPad 提供隔空播放接收，开启后自动出现在系统的音频输出列表里。</p>
+          <p class="entry">入口：<strong>控制中心 → 隔空播放</strong></p>
+        </article>
+        <article class="card">
+          <h3>Wi-Fi 投播 <span class="tag">DLNA</span></h3>
+          <p>标准的 UPnP AV 音频渲染器，手机上能看曲目信息与封面，播放、暂停、进度、音量、静音都在手机端操作。</p>
+          <p class="entry">入口：<strong>音乐 App → 投播 / 播放到设备</strong></p>
+        </article>
+        <article class="card">
+          <h3>蓝牙音频 <span class="tag">A2DP</span></h3>
+          <p>把电脑当作蓝牙音箱使用，适合不支持 Wi-Fi 投播的设备；连接期间会自动避免系统休眠造成的断音。</p>
+          <p class="entry">入口：<strong>应用内「配对新设备」→ 系统蓝牙</strong></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="features-title">
+    <div class="wrap">
+      <h2 id="features-title">主要特性</h2>
+      <p class="section-lead">为「电脑接着好音箱，但手机里的音乐放不出来」这个场景设计。</p>
+      <ul class="features">
+        <li><span class="dot">•</span><span><strong>三种通道统一出口</strong>：不管走哪条通道，声音都从电脑当前的输出设备播放。</span></li>
+        <li><span class="dot">•</span><span><strong>局域网直连</strong>：音频只在手机与电脑之间传输，不经过任何服务器。</span></li>
+        <li><span class="dot">•</span><span><strong>无需账号</strong>：打开就能用，不收集个人数据。</span></li>
+        <li><span class="dot">•</span><span><strong>中英双语</strong>：可跟随系统或手动切换，切换语言不会中断正在播放的音乐。</span></li>
+        <li><span class="dot">•</span><span><strong>托盘常驻</strong>：关闭窗口后应用退到系统托盘，投播继续，随时从托盘恢复。</span></li>
+        <li><span class="dot">•</span><span><strong>曲目信息</strong>：窗口内显示当前播放的标题、艺术家、专辑与封面。</span></li>
+        <li><span class="dot">•</span><span><strong>音量不劫持系统</strong>：隔空播放的音量调节只作用于本应用，不改动系统音量。</span></li>
+        <li><span class="dot">•</span><span><strong>干净的退出</strong>：关闭隔空播放开关时，手机端会同时停止播放并移除设备条目。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="shots-title">
+    <div class="wrap">
+      <h2 id="shots-title">界面截图</h2>
+      <p class="section-lead">主窗口只有三个开关：打开哪一路，手机就能从哪一路把声音送过来。</p>
+      <div class="gallery">
+        <figure>
+          <img src="assets/img/shot-main-zh.png" width="1920" height="1080" loading="lazy" decoding="async"
+               alt="声坞主界面：隔空播放、Wi-Fi 投播与蓝牙三个开关均未开启">
+          <figcaption>启动后：三种通道默认关闭</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/shot-serviceon-zh.png" width="1920" height="1080" loading="lazy" decoding="async"
+               alt="声坞主界面：隔空播放与 Wi-Fi 投播已开启，等待手机投播">
+          <figcaption>开启投播，等待手机连接</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/shot-playing-zh.png" width="1920" height="1080" loading="lazy" decoding="async"
+               alt="声坞播放中：窗口显示当前曲目的标题、艺术家与专辑封面，蓝牙设备已连接">
+          <figcaption>播放中：显示曲目信息与蓝牙状态</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">三步开始使用</h2>
+      <p class="section-lead">手机与电脑连同一个 Wi-Fi 即可，第一次运行需要允许一次防火墙（专用网络）。</p>
+      <ol class="steps">
+        <li><strong>从 Microsoft Store 安装并打开声坞</strong><span>在商店里搜索「声坞」或「SoundReceiver」，也可以直接用页面上的商店按钮跳转。</span></li>
+        <li><strong>按需打开投播开关</strong><span>用 iPhone 就开「隔空播放」，用安卓或鸿蒙就开「Wi-Fi 投播」，想用蓝牙则点「配对新设备」。</span></li>
+        <li><strong>在手机上选择声坞并播放</strong><span>手机端选中设备后，电脑扬声器即可出声，窗口里会显示当前曲目信息。</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="req-title">
+    <div class="wrap">
+      <h2 id="req-title">系统要求</h2>
+      <p class="section-lead">这是面向 Windows 桌面端的应用，通过微软商店安装，后续更新也由商店分发。</p>
+      <table class="specs">
+        <tbody>
+          <tr><th scope="row">操作系统</th><td>Windows 10 版本 2004（build 19041）及以上，或 Windows 11</td></tr>
+          <tr><th scope="row">处理器架构</th><td>x64</td></tr>
+          <tr><th scope="row">网络</th><td>手机与电脑处于同一局域网；首次运行请在防火墙提示中允许专用网络访问</td></tr>
+          <tr><th scope="row">蓝牙（可选）</th><td>需要支持 A2DP Sink 的蓝牙适配器，主流 Intel / Realtek / Broadcom 型号均可</td></tr>
+          <tr><th scope="row">安装方式</th><td>Microsoft Store（MSIX 打包，安装后可在开始菜单搜索「声坞」启动）</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="limits-title">
+    <div class="wrap">
+      <h2 id="limits-title">已知限制</h2>
+      <p class="section-lead">以下都是设计上的取舍，了解之后再决定是否适合你的用法。</p>
+      <ul class="limits">
+        <li>隔空播放基于 AirPlay 1（RAOP）：不支持 AirPlay 2 的多房间与立体声配对，也不支持视频与屏幕镜像。</li>
+        <li>Wi-Fi 投播只做音频渲染，能播放哪些格式取决于系统解码能力，应用不做转码。</li>
+        <li>蓝牙通道受 SBC 编码限制，音质不如 Wi-Fi 通道；电脑端不能控制手机播放，也不支持通话。</li>
+        <li>防火墙入站规则默认只对专用网络生效，连接公共网络时需要手动放行。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">常见问题</h2>
+      <p class="section-lead">关于安装、兼容性与隐私的常见疑问。</p>
+      <div class="faq">
+        <details open>
+          <summary>声坞是什么？</summary>
+          <div class="answer"><p>声坞（SoundReceiver）是一款 Windows 应用，把电脑变成无线音频接收端：手机里的声音通过隔空播放（AirPlay）、Wi-Fi 投播（DLNA）或蓝牙传到电脑，从电脑连接的扬声器播放。</p></div>
+        </details>
+        <details>
+          <summary>手机上需要装 App 吗？</summary>
+          <div class="answer"><p>不需要。iPhone 与 iPad 用系统自带的「隔空播放」，安卓与鸿蒙手机用音乐 App 里的「投播 / 播放到设备」，蓝牙则用系统蓝牙设置配对。只有电脑端需要安装声坞。</p></div>
+        </details>
+        <details>
+          <summary>支持哪些手机和电脑？</summary>
+          <div class="answer"><p>手机端：iPhone、iPad（隔空播放），安卓与鸿蒙（Wi-Fi 投播），以及任何支持蓝牙的播放设备（蓝牙通道）。电脑端：安装 Windows 10 版本 2004（build 19041）及以上或 Windows 11 的 x64 设备。</p></div>
+        </details>
+        <details>
+          <summary>音频会上传到服务器吗？</summary>
+          <div class="answer"><p>不会。音频只在你的手机和电脑之间通过局域网传输，应用不需要账号，也不收集个人数据。</p></div>
+        </details>
+        <details>
+          <summary>能用来播放视频或做屏幕镜像吗？</summary>
+          <div class="answer"><p>不能。声坞只接收音频，不支持视频与屏幕镜像。</p></div>
+        </details>
+        <details>
+          <summary>关闭窗口后投播会中断吗？</summary>
+          <div class="answer"><p>不会。关闭窗口后应用退到系统托盘，连接与投播继续保持；需要彻底退出时请使用托盘菜单里的退出命令。</p></div>
+        </details>
+        <details>
+          <summary>其他 App 的声音能投到电脑吗？</summary>
+          <div class="answer"><p>只要该 App 支持隔空播放或「投播到设备」，就能在设备列表里看到声坞。App 自身没有投播入口的，可以改用蓝牙通道：在系统蓝牙里把电脑当作音箱连接。</p></div>
+        </details>
+        <details>
+          <summary>为什么蓝牙通道的音质不如 Wi-Fi？</summary>
+          <div class="answer"><p>蓝牙音频使用 SBC 编码传输，码率有限；隔空播放与 Wi-Fi 投播走局域网，能传输质量更高的音频流。追求音质时建议优先使用 Wi-Fi 通道。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="cta-box">
+        <h2 id="download-title">在 Microsoft Store 获取声坞</h2>
+        <p>Windows 10 2004 及以上 / Windows 11 · x64 · 中英双语</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="ms-windows-store://pdp/?productid=9P70SVL1MZCH">打开商店页面</a>
+          <a class="btn btn-ghost" href="https://apps.microsoft.com/detail/9P70SVL1MZCH" rel="noopener">用浏览器查看</a>
+        </div>
+        <p class="hero-note">商店直达链接：ms-windows-store://pdp/?productid=9P70SVL1MZCH</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="links">
+      <a href="https://apps.microsoft.com/detail/9P70SVL1MZCH" rel="noopener">Microsoft Store 页面</a>
+      <a href="en/" hreflang="en" lang="en">English</a>
+    </p>
+    <p>© 2026 OMIHIKARU · 声坞 SoundReceiver</p>
+    <p class="legal">
+      AirPlay 是 Apple Inc. 的商标；Bluetooth® 是 Bluetooth SIG, Inc. 的注册商标；DLNA、Windows 与 Microsoft Store
+      为其各自所有者的商标。本页面仅用于介绍本应用，与上述公司无隶属关系。
+    </p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "声坞 SoundReceiver",
+  "alternateName": ["SoundReceiver", "声坞"],
+  "url": "https://omihikaru.github.io/SoundDockPages/",
+  "applicationCategory": "MultimediaApplication",
+  "applicationSubCategory": "音频接收器",
+  "operatingSystem": "Windows 10 版本 2004 (build 19041) 及以上；Windows 11",
+  "processorRequirements": "x64",
+  "inLanguage": ["zh-CN", "en-US"],
+  "image": "https://omihikaru.github.io/SoundDockPages/assets/img/shot-main-zh.png",
+  "description": "声坞（SoundReceiver）是一款 Windows 无线音频接收器：iPhone 与 iPad 使用隔空播放（AirPlay），安卓与鸿蒙手机使用 Wi-Fi 投播（DLNA），或直接蓝牙配对，把手机里的声音从电脑扬声器播放。局域网直连，无需账号。",
+  "downloadUrl": "https://apps.microsoft.com/detail/9P70SVL1MZCH",
+  "publisher": { "@type": "Organization", "name": "OMIHIKARU" },
+  "featureList": [
+    "隔空播放（AirPlay）音频接收",
+    "Wi-Fi 投播（DLNA）音频渲染",
+    "蓝牙音频（A2DP）接收",
+    "中英双语界面",
+    "系统托盘常驻",
+    "局域网直连，不上传音频"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "zh-CN",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "声坞是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "声坞（SoundReceiver）是一款 Windows 应用，把电脑变成无线音频接收端：手机里的声音通过隔空播放（AirPlay）、Wi-Fi 投播（DLNA）或蓝牙传到电脑，从电脑连接的扬声器播放。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "手机上需要装 App 吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不需要。iPhone 与 iPad 用系统自带的「隔空播放」，安卓与鸿蒙手机用音乐 App 里的「投播 / 播放到设备」，蓝牙则用系统蓝牙设置配对。只有电脑端需要安装声坞。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "支持哪些手机和电脑？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "手机端：iPhone、iPad（隔空播放），安卓与鸿蒙（Wi-Fi 投播），以及任何支持蓝牙的播放设备（蓝牙通道）。电脑端：安装 Windows 10 版本 2004（build 19041）及以上或 Windows 11 的 x64 设备。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "音频会上传到服务器吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不会。音频只在你的手机和电脑之间通过局域网传输，应用不需要账号，也不收集个人数据。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "能用来播放视频或做屏幕镜像吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不能。声坞只接收音频，不支持视频与屏幕镜像。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "关闭窗口后投播会中断吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不会。关闭窗口后应用退到系统托盘，连接与投播继续保持；需要彻底退出时请使用托盘菜单里的退出命令。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "其他 App 的声音能投到电脑吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "只要该 App 支持隔空播放或「投播到设备」，就能在设备列表里看到声坞。App 自身没有投播入口的，可以改用蓝牙通道：在系统蓝牙里把电脑当作音箱连接。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么蓝牙通道的音质不如 Wi-Fi？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "蓝牙音频使用 SBC 编码传输，码率有限；隔空播放与 Wi-Fi 投播走局域网，能传输质量更高的音频流。追求音质时建议优先使用 Wi-Fi 通道。"
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
